@@ -29,6 +29,7 @@ const DisciplineHub = lazy(() => import('./pages/DisciplineHub'));
 const DisciplinesIndex = lazy(() => import('./pages/DisciplinesIndex'));
 const Papers = lazy(() => import('./pages/Papers'));
 const AuthorPublications = lazy(() => import('./pages/AuthorPublications'));
+const Recordings = lazy(() => import('./pages/Recordings'));
 const Lexicon = lazy(() => import('./pages/Lexicon'));
 const CitePolicy = lazy(() => import('./pages/CitePolicy'));
 const SearchPage = lazy(() => import('./pages/SearchPage'));
@@ -139,6 +140,7 @@ export function App() {
             <Route path="/cite" element={<CitePolicy />} />
             <Route path="/papers" element={<Papers />} />
             <Route path="/publications/zazie-kanwar-torge" element={<AuthorPublications />} />
+            <Route path="/recordings" element={<Recordings />} />
             <Route path="/search" element={<SearchPage />} />
 
             {/* Redirects for earlier/alternate URL vocabulary */}
@@ -158,6 +160,8 @@ export function App() {
             <Route path="/personnel" element={<Navigate to="/fellows" replace />} />
             <Route path="/personnel/:id" element={<RecordPage type="personnel" redirectTo="/fellows" />} />
             <Route path="/audit" element={<Navigate to="/system-audit" replace />} />
+            <Route path="/albums" element={<Navigate to="/recordings" replace />} />
+            <Route path="/discography" element={<Navigate to="/recordings" replace />} />
             <Route path="/404" element={<NotFound />} />
             <Route path="*" element={<NotFound />} />
             </Routes>

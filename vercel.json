@@ -96,6 +96,16 @@
       "permanent": true
     },
     {
+      "source": "/albums",
+      "destination": "/recordings",
+      "permanent": true
+    },
+    {
+      "source": "/discography",
+      "destination": "/recordings",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

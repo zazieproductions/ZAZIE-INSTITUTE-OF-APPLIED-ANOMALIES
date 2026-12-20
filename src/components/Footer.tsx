@@ -12,6 +12,7 @@ const ARCHIVE_LINKS = [
   { to: '/research-notes', label: `Research Notes (${archiveStats.totalLogs})` },
   { to: '/monographs', label: `Monographs (${archiveStats.totalMonographs})` },
   { to: '/publications/zazie-kanwar-torge', label: 'Zazie Kanwar-Torge: Academic Papers' },
+  { to: '/recordings', label: 'Recordings - Zazie Productions Catalog' },
   { to: '/post-mortems', label: `Anomaly Post-Mortems (${archiveStats.totalFailures})` },
   { to: '/system-audit', label: `System Audit Ledger (${archiveStats.totalRevisions})` }
 ];

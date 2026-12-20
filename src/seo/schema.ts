@@ -2,7 +2,16 @@
  * schema.org JSON-LD builders. Every graph node references the same
  * Organization @id so search engines merge signals onto one entity.
  */
-import { ENTITY, SITE_URL, FOUNDER, FOUNDER_ID, FILM_SCORING_PORTFOLIO, absoluteUrl } from './site';
+import {
+  ENTITY,
+  SITE_URL,
+  FOUNDER,
+  FOUNDER_ID,
+  FILM_SCORING_PORTFOLIO,
+  RECORDINGS_CATALOG,
+  STREAMING_PROFILES,
+  absoluteUrl
+} from './site';
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -450,6 +459,111 @@ export const datasetSchema = (opts: {
   isAccessibleForFree: true,
   license: `${SITE_URL}/legal/terms`
 });
+
+/**
+ * The Zazie Productions recording artist entity. The recording name belongs
+ * to the legal parent (Zazie Productions LLC) and is fronted by its founder;
+ * the node lives on /recordings so the catalog index and every release item
+ * share one artist reference without adding non-controlled hosts to the
+ * Organization's sameAs list.
+ */
+export const RECORDING_ARTIST_ID = `${absoluteUrl('/recordings')}#artist`;
+
+export const recordingArtistSchema = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'MusicGroup',
+  '@id': RECORDING_ARTIST_ID,
+  name: 'Zazie Productions',
+  alternateName: ['Zazie Productions LLC'],
+  url: `${absoluteUrl('/recordings')}#artist`,
+  description:
+    'Recording name of Zazie Productions LLC, the company founded and owned by Zazie Kanwar-Torge. Experimental, avant-garde and electroacoustic releases, published on Bandcamp since 2019.',
+  genre: ['experimental', 'avant-garde', 'electroacoustic', 'industrial', 'musique concrète'],
+  foundingLocation: { '@type': 'Place', name: 'Asheville, North Carolina, USA' },
+  member: { '@id': FOUNDER_ID },
+  founder: { '@id': FOUNDER_ID },
+  parentOrganization: { '@id': ORG_ID },
+  sameAs: STREAMING_PROFILES.map((p: { url: string }) => p.url)
+});
+
+export interface RecordingSchemaItem {
+  title: string;
+  url: string;
+  datePublished: string;
+  year: number;
+  type: 'album' | 'deluxe' | 'ep' | 'single';
+  trackCount: number;
+  description: string;
+  durationSeconds?: number;
+}
+
+const RELEASE_TYPE: Record<RecordingSchemaItem['type'], string | undefined> = {
+  album: undefined,
+  deluxe: undefined,
+  ep: 'https://schema.org/EPRelease',
+  single: 'https://schema.org/SingleRelease'
+};
+
+const isoDuration = (seconds?: number) => {
+  if (!seconds) return undefined;
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return `PT${m ? `${m}M` : ''}${s ? `${s}S` : ''}`;
+};
+
+/**
+ * Recording catalog index: a CollectionPage whose ItemList carries one
+ * MusicAlbum (albums, EPs, deluxe editions) or MusicRecording (singles) node
+ * per release. Items link to the canonical Bandcamp release pages; the
+ * Institute hosts the index, not the audio.
+ */
+export const recordingCatalogSchema = (opts: {
+  path: string;
+  name: string;
+  description: string;
+  items: RecordingSchemaItem[];
+}) => ({
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${absoluteUrl(opts.path)}#collection`,
+  url: absoluteUrl(opts.path),
+  name: opts.name,
+  description: opts.description,
+  isPartOf: { '@id': WEBSITE_ID },
+  publisher: { '@id': ORG_ID },
+  copyrightHolder: { '@id': ORG_ID },
+  about: { '@id': RECORDING_ARTIST_ID },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: opts.items.length,
+    itemListElement: opts.items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': it.type === 'single' ? 'MusicRecording' : 'MusicAlbum',
+        '@id': `${it.url}#release`,
+        name: it.title,
+        url: it.url,
+        sameAs: it.url,
+        description: it.description,
+        datePublished: it.datePublished,
+        ...(it.type === 'single'
+          ? { duration: isoDuration(it.durationSeconds) }
+          : { numTracks: it.trackCount }),
+        ...(RELEASE_TYPE[it.type] ? { albumReleaseType: RELEASE_TYPE[it.type] } : {}),
+        byArtist: {
+          '@type': 'MusicGroup',
+          '@id': RECORDING_ARTIST_ID,
+          name: 'Zazie Productions'
+        },
+        publisher: { '@id': ORG_ID }
+      }
+    }))
+  }
+});
+
+/** The catalog landing page on Bandcamp, exposed as an external follow link. */
+export const RECORDING_CATALOG_URL = RECORDINGS_CATALOG.url;
 
 /** Parse `35°00'42.1"N 115°28'19.4"W` into decimal degrees. */
 export function parseDms(coords: string): { latitude: number; longitude: number } | undefined {

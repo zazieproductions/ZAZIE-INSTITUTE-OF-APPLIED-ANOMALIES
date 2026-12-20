@@ -134,6 +134,14 @@ export const Founder: React.FC = () => (
           <div><dt className="text-zinc-400">Founded</dt><dd className="text-zinc-100">{ENTITY.founded} - Mojave Basin, California</dd></div>
           <div><dt className="text-zinc-400">Research cycle</dt><dd className="text-zinc-100">{archiveStats.operationalYears}</dd></div>
           <div>
+            <dt className="text-zinc-400">Recordings</dt>
+            <dd>
+              <Link to="/recordings" className="text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                Recording catalog index
+              </Link>
+            </dd>
+          </div>
+          <div>
             <dt className="text-zinc-400">Film scoring practice</dt>
             <dd>
               <a href={FILM_SCORING_PORTFOLIO.url} className="text-[#dfb76c] hover:underline inline-flex items-center gap-1">
@@ -152,13 +160,14 @@ export const Founder: React.FC = () => (
           <li><Link to="/legal/institutional-status" className="text-zinc-300 hover:text-[#dfb76c] inline-flex items-center gap-1.5"><Building2 className="w-3 h-3 text-[#dfb76c]" aria-hidden="true" /> Institutional Status notice</Link></li>
           <li><Link to="/legal/trademarks" className="text-zinc-300 hover:text-[#dfb76c] inline-flex items-center gap-1.5"><Scale className="w-3 h-3 text-[#dfb76c]" aria-hidden="true" /> Trademarks &amp; IP Notice</Link></li>
           <li><Link to="/cite" className="text-zinc-300 hover:text-[#dfb76c] inline-flex items-center gap-1.5"><ArrowRight className="w-3 h-3 text-[#dfb76c]" aria-hidden="true" /> Citation Policy</Link></li>
+          <li><Link to="/recordings" className="text-zinc-300 hover:text-[#dfb76c] inline-flex items-center gap-1.5"><ArrowRight className="w-3 h-3 text-[#dfb76c]" aria-hidden="true" /> Recording Catalog Index</Link></li>
         </ul>
       </aside>
     </section>
 
     <section aria-labelledby="founded-operates" className="bg-[#05080f] border border-[#213045] rounded-xl p-6 space-y-4">
       <h2 id="founded-operates" className="text-lg font-bold text-white">What {FOUNDER.name} founded and operates</h2>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 text-xs">
         <li>
           <Link to="/" className="block h-full p-3.5 bg-[#03060a] border border-[#1b2738] hover:border-[#dfb76c]/70 rounded-lg group">
             <div className="font-bold text-zinc-100 group-hover:text-[#dfb76c]">The Research Archive</div>
@@ -188,6 +197,12 @@ export const Founder: React.FC = () => (
             <div className="font-bold text-zinc-100 group-hover:text-[#dfb76c]">The Composition Practice</div>
             <p className="text-zinc-400 mt-1.5 leading-relaxed">Original scores for psychological horror, folk horror and slow-burn thrillers, released through Zazie Productions.</p>
           </a>
+        </li>
+        <li>
+          <Link to="/recordings" className="block h-full p-3.5 bg-[#03060a] border border-[#1b2738] hover:border-[#dfb76c]/70 rounded-lg group">
+            <div className="font-bold text-zinc-100 group-hover:text-[#dfb76c]">The Recording Catalog</div>
+            <p className="text-zinc-400 mt-1.5 leading-relaxed">Albums, deluxe editions, EPs and singles published under the Zazie Productions name since 2019.</p>
+          </Link>
         </li>
       </ul>
       <p className="text-[11px] text-zinc-500 font-mono border-t border-[#1b2636] pt-3">

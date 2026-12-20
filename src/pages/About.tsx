@@ -153,6 +153,16 @@ export const About: React.FC = () => (
           to hear selected cues, view the showreel and discuss a scoring commission. Film-scoring inquiries are
           handled through that portfolio, separately from Institute research inquiries.
         </p>
+        <h2 className="text-lg font-bold text-white pt-2">Recordings at Zazie Productions</h2>
+        <p>
+          The company also publishes a recorded catalog under the Zazie Productions name - albums, deluxe editions, EPs
+          and singles released on Bandcamp since 2019. The Institute&apos;s{' '}
+          <Link to="/recordings" className="text-[#dfb76c] underline underline-offset-4 hover:text-white">
+            recording catalog index
+          </Link>{' '}
+          lists every release and links each one to its canonical Bandcamp page; the audio and licensing terms are
+          published there.
+        </p>
         <h2 className="text-lg font-bold text-white pt-2">Primary Fields</h2>
         <ul className="flex flex-wrap gap-2 font-mono text-[11px]">
           {ENTITY.fields.map(f => (

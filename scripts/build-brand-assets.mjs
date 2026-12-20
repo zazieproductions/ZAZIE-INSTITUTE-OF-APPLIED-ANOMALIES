@@ -157,7 +157,8 @@ const sectionCards = [
   ['og-fellows', { kicker: 'ZIAA · RESEARCH FELLOWSHIP', title: ['The', 'Fellowship'], subtitle: 'Research fellows &amp; their programs' }],
   ['og-field-stations', { kicker: 'ZIAA · REMOTE INFRASTRUCTURE', title: ['Field', 'Stations'], subtitle: 'Remote listening stations · instrumentation' }],
   ['og-disciplines', { kicker: 'ZIAA · RESEARCH MAP', title: ['Research', 'Divisions'], subtitle: 'Eight divisions · one canonical landing each' }],
-  ['og-papers', { kicker: 'ZIAA · OPEN ACCESS', title: ['Papers', 'Corpus'], subtitle: 'Crawlable PDFs with full citation metadata' }]
+  ['og-papers', { kicker: 'ZIAA · OPEN ACCESS', title: ['Papers', 'Corpus'], subtitle: 'Crawlable PDFs with full citation metadata' }],
+  ['og-recordings', { kicker: 'ZIAA · RECORDING CATALOG', title: ['Zazie Productions', 'Recordings'], subtitle: 'Albums · deluxe editions · EPs · singles on Bandcamp' }]
 ];
 for (const [name, opts] of sectionCards) await og(name, opts);
 console.log('[brand] icons, OG images (default + section cards) and manifest written');

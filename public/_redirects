@@ -17,3 +17,5 @@
 /personnel            /fellows              301
 /personnel/*          /fellows/:splat       301
 /audit                /system-audit         301
+/albums               /recordings           301
+/discography          /recordings           301

@@ -10,7 +10,7 @@ import { ENTITY, FOUNDER } from '../seo/site';
 import { prestigeLead } from '../seo/canonicalFacts';
 import { founderPersonSchema, organizationSchema, websiteSchema } from '../seo/schema';
 import {
-  Activity, Cpu, FileText, AlertTriangle, ArrowRight, Layers, Radio, Zap, BookOpen, Users, MapPin, Clapperboard
+  Activity, Cpu, FileText, AlertTriangle, ArrowRight, Layers, Radio, Zap, BookOpen, Users, MapPin, Clapperboard, Disc3
 } from 'lucide-react';
 
 const DISCIPLINE_SUMMARIES: Record<string, string> = {
@@ -429,6 +429,32 @@ export const Dashboard: React.FC = () => {
         </ul>
         <Link to="/field-stations" className="inline-flex items-center gap-1 mt-3 text-xs font-mono text-[#dfb76c] hover:underline">
           All {archiveStats.totalFieldSites} field stations <ArrowRight className="w-3 h-3" aria-hidden="true" />
+        </Link>
+      </section>
+
+      {/* Parent studio - recordings and the commercial composition practice of Zazie Productions LLC */}
+      <section
+        aria-labelledby="parent-recordings-heading"
+        className="bg-[#05080f] border border-[#213045] rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4"
+      >
+        <div className="space-y-1.5 max-w-3xl">
+          <div className="archival-stamp text-[9px] font-mono">PARENT STUDIO // RECORDED CATALOG</div>
+          <h2 id="parent-recordings-heading" className="text-sm md:text-base font-bold text-white tracking-wide">
+            Recordings by Zazie Productions
+          </h2>
+          <p className="text-xs text-zinc-400 leading-relaxed">
+            The {ENTITY.legalParent} catalog is published under the Zazie Productions name: albums, deluxe editions,
+            EPs and singles released on Bandcamp since 2019. The Institute keeps a reference index that links each
+            release to its canonical Bandcamp page.
+          </p>
+        </div>
+        <Link
+          to="/recordings"
+          className="shrink-0 px-4 py-2 bg-[#0d0a04] hover:bg-[#161309] border border-[#8c6d31] text-[#dfb76c] hover:text-white font-bold text-xs rounded transition-all flex items-center gap-2"
+        >
+          <Disc3 className="w-3.5 h-3.5" aria-hidden="true" />
+          <span>Recording catalog index</span>
+          <ArrowRight className="w-3 h-3" aria-hidden="true" />
         </Link>
       </section>
 

@@ -137,6 +137,37 @@ export const FILM_SCORING_PORTFOLIO = {
   label: 'Horror film scoring portfolio'
 } as const;
 
+/**
+ * Recorded catalog - the releases published under the Zazie Productions name
+ * by Zazie Productions LLC, the legal parent that operates ZIAA. The release
+ * pages, audio, liner notes and purchase options live on Bandcamp; the
+ * Institute keeps only a reference index at /recordings. Bandcamp `/track/`
+ * and `/album/` URLs are linked verbatim - never normalize one to the other.
+ */
+export const RECORDINGS_CATALOG = {
+  /** Bandcamp catalog landing page (all releases). */
+  url: 'https://zazieproductions.bandcamp.com/music',
+  /** Bare host, for URL-style anchors and monospace fact sheets. */
+  displayUrl: 'zazieproductions.bandcamp.com',
+  /** Canonical one-line framing used in copy and machine-readable surfaces. */
+  description:
+    'The recorded catalog of Zazie Productions LLC, published under the Zazie Productions name: albums, deluxe editions, EPs and singles released on Bandcamp since 2019.',
+  /** Short label for cards, footers and fact sheets. */
+  label: 'Zazie Productions recording catalog'
+} as const;
+
+/**
+ * Streaming and storefront profiles for the Zazie Productions recordings.
+ * Linked as a one-line pointer from /recordings; the Institute does not
+ * mirror these catalogs because release availability changes there first.
+ */
+export const STREAMING_PROFILES = [
+  { label: 'Bandcamp', url: 'https://zazieproductions.bandcamp.com/music' },
+  { label: 'Apple Music', url: 'https://music.apple.com/us/artist/zazie-productions/1623719351' },
+  { label: 'Spotify', url: 'https://open.spotify.com/artist/4UOgvZEOo7xBhFBjJvlMm0' },
+  { label: 'Deezer', url: 'https://www.deezer.com/us/artist/170543657' }
+] as const;
+
 // Canonical discipline vocabulary - single source for nav, sitemap, schema, internal anchoring.
 export const DISCIPLINE_SLUGS: Record<string, string> = {
   'Applied Anomalies': 'applied-anomalies',

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zazieinstitute.org/</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://zazieinstitute.org/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://zazieinstitute.org/about</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://zazieinstitute.org/founder</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://zazieinstitute.org/prototypes</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://zazieinstitute.org/patents</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zazieinstitute.org/monographs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zazieinstitute.org/acoustic-bench</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://zazieinstitute.org/spectra-lab</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -25,176 +25,177 @@
   <url><loc>https://zazieinstitute.org/lexicon</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://zazieinstitute.org/cite</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/disciplines</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/acoustic-architecture</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/applied-anomalies</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/computational-creativity</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/experimental-audio-systems</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/generative-software</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/perceptual-interfaces</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/signal-archaeology</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/disciplines/speculative-engineering</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/acoustic-architecture</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/applied-anomalies</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/computational-creativity</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/experimental-audio-systems</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/generative-software</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/perceptual-interfaces</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/signal-archaeology</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/disciplines/speculative-engineering</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zazieinstitute.org/papers</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zazieinstitute.org/publications/zazie-kanwar-torge</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-001</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-002</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-003</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-004</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-005</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-006</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-007</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-008</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-009</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-010</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-011</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-012</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-013</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-014</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-015</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-016</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-017</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-018</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-019</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-020</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-021</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-022</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-023</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-024</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-025</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-026</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-027</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-028</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-029</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-030</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-031</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-032</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-033</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-034</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-035</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-036</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-037</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-038</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-039</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-040</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-041</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-042</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-043</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-044</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-045</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-046</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-047</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-048</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-049</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-050</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-051</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-052</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-053</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-054</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-055</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-056</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-057</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-058</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-059</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-060</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-061</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-062</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-063</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-064</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-065</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-066</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-067</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-068</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-069</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-070</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-071</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-072</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-073</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-074</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-075</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-076</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-077</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-078</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-079</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-080</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-081</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-082</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-083</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-084</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-085</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-086</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-087</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-088</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-089</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-090</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-091</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-092</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-093</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-094</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-095</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-096</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-097</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-098</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-099</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-100</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-101</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-102</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-103</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-104</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-105</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-106</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-107</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-108</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-109</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-110</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-111</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-112</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-113</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-114</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-115</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-116</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-117</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-118</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-119</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-120</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-121</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-122</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-123</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-124</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-125</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-126</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-127</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-128</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-129</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-130</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-131</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-132</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-133</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-134</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-135</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-136</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-137</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-138</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-139</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-140</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-141</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-142</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-143</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-144</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-145</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-146</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-147</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-148</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-149</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-150</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-151</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-152</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-153</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-154</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-155</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-156</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-157</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-158</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-159</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://zazieinstitute.org/prototypes/prot-160</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/recordings</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-001</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-002</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-003</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-004</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-005</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-006</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-007</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-008</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-009</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-010</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-011</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-012</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-013</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-014</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-015</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-016</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-017</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-018</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-019</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-020</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-021</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-022</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-023</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-024</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-025</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-026</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-027</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-028</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-029</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-030</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-031</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-032</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-033</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-034</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-035</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-036</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-037</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-038</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-039</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-040</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-041</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-042</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-043</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-044</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-045</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-046</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-047</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-048</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-049</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-050</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-051</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-052</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-053</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-054</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-055</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-056</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-057</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-058</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-059</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-060</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-061</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-062</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-063</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-064</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-065</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-066</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-067</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-068</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-069</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-070</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-071</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-072</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-073</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-074</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-075</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-076</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-077</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-078</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-079</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-080</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-081</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-082</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-083</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-084</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-085</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-086</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-087</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-088</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-089</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-090</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-091</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-092</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-093</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-094</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-095</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-096</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-097</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-098</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-099</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-100</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-101</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-102</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-103</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-104</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-105</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-106</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-107</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-108</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-109</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-110</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-111</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-112</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-113</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-114</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-115</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-116</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-117</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-118</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-119</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-120</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-121</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-122</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-123</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-124</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-125</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-126</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-127</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-128</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-129</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-130</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-131</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-132</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-133</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-134</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-135</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-136</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-137</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-138</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-139</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-140</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-141</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-142</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-143</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-144</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-145</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-146</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-147</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-148</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-149</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-150</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-151</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-152</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-153</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-154</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-155</loc><lastmod>2025-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-156</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-157</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-158</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-159</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zazieinstitute.org/prototypes/prot-160</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-001</loc><lastmod>2021-01-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-002</loc><lastmod>2022-02-02</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-003</loc><lastmod>2023-03-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -206,7 +207,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-009</loc><lastmod>2023-09-09</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-010</loc><lastmod>2024-10-10</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-011</loc><lastmod>2025-11-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-012</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-012</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-013</loc><lastmod>2021-01-13</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-014</loc><lastmod>2022-02-14</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-015</loc><lastmod>2023-03-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -218,7 +219,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-021</loc><lastmod>2023-09-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-022</loc><lastmod>2024-10-22</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-023</loc><lastmod>2025-11-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-024</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-024</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-025</loc><lastmod>2021-01-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-026</loc><lastmod>2022-02-26</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-027</loc><lastmod>2023-03-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -230,7 +231,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-033</loc><lastmod>2023-09-07</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-034</loc><lastmod>2024-10-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-035</loc><lastmod>2025-11-09</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-036</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-036</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-037</loc><lastmod>2021-01-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-038</loc><lastmod>2022-02-12</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-039</loc><lastmod>2023-03-13</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -242,7 +243,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-045</loc><lastmod>2023-09-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-046</loc><lastmod>2024-10-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-047</loc><lastmod>2025-11-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-048</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-048</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-049</loc><lastmod>2021-01-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-050</loc><lastmod>2022-02-24</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-051</loc><lastmod>2023-03-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -254,7 +255,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-057</loc><lastmod>2023-09-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-058</loc><lastmod>2024-10-06</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-059</loc><lastmod>2025-11-07</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-060</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-060</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-061</loc><lastmod>2021-01-09</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-062</loc><lastmod>2022-02-10</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-063</loc><lastmod>2023-03-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -266,7 +267,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-069</loc><lastmod>2023-09-17</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-070</loc><lastmod>2024-10-18</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-071</loc><lastmod>2025-11-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-072</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-072</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-073</loc><lastmod>2021-01-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-074</loc><lastmod>2022-02-22</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-075</loc><lastmod>2023-03-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -278,7 +279,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-081</loc><lastmod>2023-09-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-082</loc><lastmod>2024-10-04</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-083</loc><lastmod>2025-11-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-084</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-084</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-085</loc><lastmod>2021-01-07</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-086</loc><lastmod>2022-02-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-087</loc><lastmod>2023-03-09</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -290,7 +291,7 @@
   <url><loc>https://zazieinstitute.org/patents/pat-2023-093</loc><lastmod>2023-09-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2024-094</loc><lastmod>2024-10-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2025-095</loc><lastmod>2025-11-17</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/patents/pat-2026-096</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/patents/pat-2026-096</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2021-097</loc><lastmod>2021-01-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2022-098</loc><lastmod>2022-02-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zazieinstitute.org/patents/pat-2023-099</loc><lastmod>2023-03-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -570,7 +571,7 @@
   <url><loc>https://zazieinstitute.org/research-notes/log-058</loc><lastmod>2025-09-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-057</loc><lastmod>2025-10-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-056</loc><lastmod>2025-11-11</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-055</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-055</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-054</loc><lastmod>2026-01-17</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-053</loc><lastmod>2026-02-20</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-052</loc><lastmod>2026-03-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -580,9 +581,9 @@
   <url><loc>https://zazieinstitute.org/research-notes/log-048</loc><lastmod>2026-07-07</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-047</loc><lastmod>2026-08-10</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-046</loc><lastmod>2026-09-13</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-045</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-044</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-043</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-045</loc><lastmod>2026-10-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-044</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-043</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-042</loc><lastmod>2026-01-25</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-041</loc><lastmod>2026-02-28</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-040</loc><lastmod>2026-03-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -591,10 +592,10 @@
   <url><loc>https://zazieinstitute.org/research-notes/log-037</loc><lastmod>2026-06-12</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-036</loc><lastmod>2026-07-15</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-035</loc><lastmod>2026-08-18</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-034</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-033</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-032</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-031</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-034</loc><lastmod>2026-09-21</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-033</loc><lastmod>2026-10-24</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-032</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-031</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-030</loc><lastmod>2026-01-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-029</loc><lastmod>2026-02-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-028</loc><lastmod>2026-03-11</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -604,9 +605,9 @@
   <url><loc>https://zazieinstitute.org/research-notes/log-024</loc><lastmod>2026-07-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-023</loc><lastmod>2026-08-26</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-022</loc><lastmod>2026-09-01</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-021</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-020</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-019</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-021</loc><lastmod>2026-10-04</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-020</loc><lastmod>2026-11-07</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-019</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-018</loc><lastmod>2026-01-13</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-017</loc><lastmod>2026-02-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-016</loc><lastmod>2026-03-19</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -616,9 +617,9 @@
   <url><loc>https://zazieinstitute.org/research-notes/log-012</loc><lastmod>2026-07-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-011</loc><lastmod>2026-08-06</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-010</loc><lastmod>2026-09-09</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-009</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-008</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/research-notes/log-007</loc><lastmod>2026-09-16</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-009</loc><lastmod>2026-10-12</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-008</loc><lastmod>2026-11-15</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zazieinstitute.org/research-notes/log-007</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-006</loc><lastmod>2026-01-21</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-005</loc><lastmod>2026-02-24</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/research-notes/log-004</loc><lastmod>2026-03-27</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -655,40 +656,40 @@
   <url><loc>https://zazieinstitute.org/post-mortems/inc-2026-20</loc><lastmod>2026-05-14</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/post-mortems/inc-2026-21</loc><lastmod>2026-07-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zazieinstitute.org/post-mortems/inc-2026-22</loc><lastmod>2026-08-19</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-001</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-002</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-003</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-004</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-005</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-006</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-007</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-008</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-009</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-010</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-011</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-012</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-013</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-014</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-015</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-016</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-017</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-018</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-019</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/fellows/fellow-020</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-01</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-02</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-03</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-04</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-05</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-06</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-07</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-08</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-09</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-10</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-11</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-12</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-13</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-14</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-15</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zazieinstitute.org/field-stations/site-16</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-001</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-002</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-003</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-004</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-005</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-006</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-007</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-008</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-009</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-010</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-011</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-012</loc><lastmod>2021-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-013</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-014</loc><lastmod>2023-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-015</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-016</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-017</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-018</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-019</loc><lastmod>2024-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/fellows/fellow-020</loc><lastmod>2022-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-01</loc><lastmod>2021-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-02</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-03</loc><lastmod>2021-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-04</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-05</loc><lastmod>2023-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-06</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-07</loc><lastmod>2023-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-08</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-09</loc><lastmod>2023-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-10</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-11</loc><lastmod>2023-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-12</loc><lastmod>2023-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-13</loc><lastmod>2024-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-14</loc><lastmod>2024-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-15</loc><lastmod>2022-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zazieinstitute.org/field-stations/site-16</loc><lastmod>2024-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>

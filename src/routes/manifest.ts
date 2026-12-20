@@ -81,6 +81,8 @@ export const STATIC_ROUTES: RouteEntry[] = [
   { path: '/papers', changefreq: 'monthly', priority: 0.8 },
   // Author publication index: abstracts and canonical links to source-hosted papers.
   { path: '/publications/zazie-kanwar-torge', changefreq: 'monthly', priority: 0.8 },
+  // Reference index of the Zazie Productions LLC recording catalog (links to Bandcamp).
+  { path: '/recordings', changefreq: 'monthly', priority: 0.8 },
   { path: '/search', changefreq: 'yearly', priority: 0.1, noindex: true },
   { path: '/404', changefreq: 'yearly', priority: 0.0, noindex: true }
 ];

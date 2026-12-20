@@ -395,7 +395,12 @@ export const DisciplineHub: React.FC = () => {
           {' '}- the parent studio applies this research in professional practice: {ENTITY.legalParent} composes{' '}
           <a href={FILM_SCORING_PORTFOLIO.url} className="text-[#dfb76c] hover:underline">
             original scores for horror cinema
-          </a>, drawing on the Institute&apos;s work in {meta.name}.
+          </a>{' '}
+          and publishes its recordings under the Zazie Productions name - see the{' '}
+          <Link to="/recordings" className="text-[#dfb76c] hover:underline">
+            recording catalog index
+          </Link>
+          {' '}- drawing on the Institute&apos;s work in {meta.name}.
         </p>
       </section>
 

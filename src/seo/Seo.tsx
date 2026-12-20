@@ -54,6 +54,7 @@ const SECTION_OG: { prefix: string; image: string; label: string }[] = [
   { prefix: '/field-stations', image: '/brand/og-field-stations.png', label: 'Field Stations' },
   { prefix: '/disciplines', image: '/brand/og-disciplines.png', label: 'Research Divisions' },
   { prefix: '/papers', image: '/brand/og-papers.png', label: 'Open-Access Papers' },
+  { prefix: '/recordings', image: '/brand/og-recordings.png', label: 'Zazie Productions Recordings' },
   { prefix: '/founder', image: '/brand/og-founder.png', label: 'Founder & Director' },
   { prefix: '/about', image: '/brand/og-about.png', label: 'Institute Profile' }
 ];
