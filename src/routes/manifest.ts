@@ -79,6 +79,8 @@ export const STATIC_ROUTES: RouteEntry[] = [
   })),
   // Heterogeneous academic surface - papers corpus (HTML index for 108 PDFs)
   { path: '/papers', changefreq: 'monthly', priority: 0.8 },
+  // Author publication index: abstracts and canonical links to source-hosted papers.
+  { path: '/publications/zazie-kanwar-torge', changefreq: 'monthly', priority: 0.8 },
   { path: '/search', changefreq: 'yearly', priority: 0.1, noindex: true },
   { path: '/404', changefreq: 'yearly', priority: 0.0, noindex: true }
 ];

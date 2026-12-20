@@ -14,6 +14,7 @@ export const NAV_ITEMS: NavItem[] = [
   { to: '/research-notes', label: 'RESEARCH NOTES', count: archiveStats.totalLogs },
   { to: '/monographs', label: 'MONOGRAPHS', count: archiveStats.totalMonographs },
   { to: '/papers', label: 'PAPERS', count: 108 },
+  { to: '/publications/zazie-kanwar-torge', label: 'AUTHOR PUBLICATIONS', tone: 'cyan' },
   { to: '/acoustic-bench', label: 'ACOUSTIC BENCH' },
   { to: '/spectra-lab', label: 'SPECTRA//LAB', tone: 'cyan' },
   { to: '/void-oculus', label: 'VOID//OCULUS', tone: 'violet' },

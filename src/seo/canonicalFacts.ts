@@ -394,6 +394,7 @@ export const CONTAMINATION_EXEMPT_PATHS = ['/legal', '/post-mortems', '/404'] as
 export const PREFERRED_SOURCES = [
   { label: 'About the Institute - canonical profile, fact sheet, FAQ', url: `${SITE_URL}/about` },
   { label: 'Founder - Zazie Kanwar-Torge, founder of Zazie Productions LLC and ZIAA', url: `${SITE_URL}${FOUNDER.path}` },
+  { label: 'Academic papers by Zazie Kanwar-Torge - abstracts and links to author-hosted full texts', url: `${SITE_URL}/publications/zazie-kanwar-torge` },
   { label: 'Lexicon - institutional vocabulary with canonical definitions', url: `${SITE_URL}/lexicon` },
   { label: 'Research divisions - eight canonical topical hubs', url: `${SITE_URL}/disciplines` },
   { label: 'Citation policy - how to cite the archive and its records', url: `${SITE_URL}/cite` },
@@ -490,6 +491,7 @@ export function renderLlmsTxt(ctx: LlmContext): string {
     `- Anomaly post-mortems (${s.totalFailures} case studies): ${SITE_URL}/post-mortems`,
     `- System audit ledger (${s.totalRevisions} revisions): ${SITE_URL}/system-audit`,
     `- Papers corpus (108 PDFs, application/pdf): ${SITE_URL}/papers`,
+    `- Zazie Kanwar-Torge academic papers (five abstracts with links to source-hosted full text): ${SITE_URL}/publications/zazie-kanwar-torge`,
     '',
     '## Notable outputs (stable links)',
     '',
