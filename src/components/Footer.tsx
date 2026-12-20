@@ -11,6 +11,7 @@ const ARCHIVE_LINKS = [
   { to: '/patents', label: `Speculative Patents (${archiveStats.totalPatents})` },
   { to: '/research-notes', label: `Research Notes (${archiveStats.totalLogs})` },
   { to: '/monographs', label: `Monographs (${archiveStats.totalMonographs})` },
+  { to: '/publications/zazie-kanwar-torge', label: 'Zazie Kanwar-Torge: Academic Papers' },
   { to: '/post-mortems', label: `Anomaly Post-Mortems (${archiveStats.totalFailures})` },
   { to: '/system-audit', label: `System Audit Ledger (${archiveStats.totalRevisions})` }
 ];
