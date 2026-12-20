@@ -66,13 +66,10 @@ export const Footer: React.FC = () => {
             <div>
               <div className="flex items-center gap-2 text-white font-bold text-sm tracking-wide">
                 <span>{ENTITY.name.toUpperCase()} ({ENTITY.abbreviation})</span>
-                <span className="hidden sm:inline-block px-1.5 py-0.5 rounded text-[9px] font-mono bg-[#161309] border border-[#8c6d31] text-[#dfb76c]">
-                  EST. {ENTITY.founded}
-                </span>
               </div>
               <p className="text-xs text-zinc-300 mt-1">
                 Independent research institute &amp; open archive · a research division of{' '}
-                <strong className="text-zinc-200">{ENTITY.legalParent}</strong> · founded by{' '}
+                <strong className="text-zinc-200">{ENTITY.legalParent}</strong> · directed by{' '}
                 <Link to="/founder" className="text-[#dfb76c] hover:underline font-bold">{FOUNDER.name}</Link>
               </p>
               <p className="text-xs text-[#c5a059] italic mt-0.5">“{ENTITY.tagline}”</p>
@@ -137,7 +134,7 @@ export const Footer: React.FC = () => {
         {/* Legal */}
         <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] text-zinc-400 font-mono">
           <p>
-            {COPYRIGHT_NOTICE} Founded by <Link to="/founder" className="text-zinc-300 hover:text-white hover:underline underline-offset-2">{FOUNDER.name}</Link>.
+            {COPYRIGHT_NOTICE} Directed by <Link to="/founder" className="text-zinc-300 hover:text-white hover:underline underline-offset-2">{FOUNDER.name}</Link>.
           </p>
           <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
             {LEGAL_LINKS.map(l => (

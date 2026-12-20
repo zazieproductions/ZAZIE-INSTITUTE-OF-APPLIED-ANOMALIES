@@ -51,12 +51,12 @@ const FAQ = [
     a: STATUS_ANSWER.short
   },
   {
-    q: 'Who founded the Zazie Institute of Applied Anomalies?',
-    a: 'ZIAA was founded by Zazie Kanwar-Torge in 2021 in the Mojave Basin, California. Zazie Kanwar-Torge is the founder and owner of Zazie Productions LLC, which operates the Institute as its research division, and serves as the Institute’s founder and director.'
+    q: 'Who directs the Zazie Institute of Applied Anomalies?',
+    a: 'Zazie Kanwar-Torge is the Institute’s founder and director and the owner of Zazie Productions LLC, which operates the Institute as its research division.'
   },
   {
     q: 'Who operates the Zazie Institute of Applied Anomalies?',
-    a: 'ZIAA is operated by Zazie Productions LLC - founded and owned by Zazie Kanwar-Torge - as its research division. It was founded in 2021 in the Mojave Basin, California, and its research cycle has run from 2021 through 2026 under the direction of its founder and founding researchers.'
+    a: 'ZIAA is operated by Zazie Productions LLC - owned by Zazie Kanwar-Torge - as its research division. Its research cycle has run from 2021 through 2026 under the direction of its founder and core researchers.'
   }
 ];
 
@@ -64,7 +64,7 @@ export const About: React.FC = () => (
   <div className="space-y-6 font-serif">
       <Seo
         title="About the Institute"
-        description={`About the ${ENTITY.name} (ZIAA): independent research institute founded by Zazie Kanwar-Torge and operated by Zazie Productions LLC.`}
+        description={`About the ${ENTITY.name} (ZIAA): independent research institute operated by Zazie Productions LLC and directed by Zazie Kanwar-Torge.`}
         path="/about"
         keywords={['about ZIAA', 'Zazie Institute', 'Zazie Kanwar-Torge', 'Zazie Kanwar-Torge ZIAA', 'Zazie Productions LLC founder', 'independent research institute', 'applied anomalies', 'experimental audio research', ...ENTITY.fields]}
         jsonLd={[
@@ -137,7 +137,7 @@ export const About: React.FC = () => (
         </p>
         <p>
           The Institute operates as the research and creative-technology division of{' '}
-          <strong className="text-zinc-100">{ENTITY.legalParent}</strong>, founded and owned by{' '}
+          <strong className="text-zinc-100">{ENTITY.legalParent}</strong>, owned by{' '}
           <Link to="/founder" className="text-[#dfb76c] hover:underline font-bold">Zazie Kanwar-Torge</Link>,
           the Institute&apos;s founder and director. Its archive spans the {archiveStats.operationalYears}{' '}
           research cycle and is maintained as a permanent, citable record.
@@ -177,9 +177,8 @@ export const About: React.FC = () => (
           <div><dt className="text-zinc-400">Name</dt><dd className="text-zinc-100">{ENTITY.name}</dd></div>
           <div><dt className="text-zinc-400">Abbreviation</dt><dd className="text-zinc-100">{ENTITY.abbreviation}</dd></div>
           <div><dt className="text-zinc-400">Type</dt><dd className="text-zinc-100">{ENTITY.type}</dd></div>
-          <div><dt className="text-zinc-400">Founded</dt><dd className="text-zinc-100">{ENTITY.founded} - {CANONICAL.foundingLocation}</dd></div>
           <div><dt className="text-zinc-400">Founder &amp; director</dt><dd className="text-zinc-100"><Link to="/founder" className="text-[#dfb76c] hover:underline">{FOUNDER.name}</Link></dd></div>
-          <div><dt className="text-zinc-400">Founding researchers</dt><dd className="text-zinc-100">{CANONICAL.founders.join(', ')}</dd></div>
+          <div><dt className="text-zinc-400">Core researchers</dt><dd className="text-zinc-100">{CANONICAL.founders.join(', ')}</dd></div>
           <div><dt className="text-zinc-400">Parent organisation</dt><dd className="text-zinc-100">{ENTITY.legalParent}</dd></div>
           <div><dt className="text-zinc-400">Research cycle</dt><dd className="text-zinc-100">{archiveStats.operationalYears}</dd></div>
           <div><dt className="text-zinc-400">Motto</dt><dd className="text-zinc-100 italic">Auditus Inauditi - hearing the unheard</dd></div>

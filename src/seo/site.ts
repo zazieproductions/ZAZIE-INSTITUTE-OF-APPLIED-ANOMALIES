@@ -20,7 +20,7 @@ export const FOUNDER = {
   jobTitle: 'Founder of Zazie Productions LLC; Founder & Director of the Zazie Institute of Applied Anomalies',
   shortRole: 'Founder & Director',
   description:
-    'Zazie Kanwar-Torge is the founder and owner of Zazie Productions LLC and the founder and director of the Zazie Institute of Applied Anomalies (ZIAA), the independent research institute and open archive the company operates from the Mojave Basin, California.'
+    'Zazie Kanwar-Torge is the founder and owner of Zazie Productions LLC and the founder and director of the Zazie Institute of Applied Anomalies (ZIAA), the independent research institute and open archive operated by the company.'
 } as const;
 
 /** Canonical @id of the founder's Person node - referenced by every schema. */
@@ -28,7 +28,7 @@ export const FOUNDER_ID = `${SITE_URL}/founder#person`;
 
 /**
  * Trademark portfolio - common-law marks owned by Zazie Productions LLC
- * (founded and owned by Zazie Kanwar-Torge). Displayed with ™ across legal
+ * (owned by Zazie Kanwar-Torge). Displayed with ™ across legal
  * surfaces, the footer and the masthead; the full notice lives at
  * /legal/trademarks. Never render these with ® (no registration is claimed).
  */
@@ -55,8 +55,6 @@ export const ENTITY = {
   name: 'Zazie Institute of Applied Anomalies',
   abbreviation: 'ZIAA',
   legalParent: 'Zazie Productions LLC',
-  founded: '2021',
-  foundingLocation: 'Mojave Basin, California, USA',
   /** Canonical entity-type label - kept in sync with src/seo/canonicalFacts.ts. */
   type: 'Independent research institute and open research archive',
   tagline: 'Applied Anomalies · Experimental Systems · Audio Technology · Computational Creativity',
@@ -66,7 +64,7 @@ export const ENTITY = {
    * with this base string; scripts/geo-check.mjs enforces the overlap).
    */
   shortDescription:
-    'The Zazie Institute of Applied Anomalies (ZIAA) is an independent research institute and open archive, founded in 2021 in the Mojave Basin, California, and operated by Zazie Productions LLC. Organized into eight research divisions, the Institute develops experimental sound technology, perceptual interfaces and computational instruments, and publishes its work as a permanent, citable research archive.',
+    'The Zazie Institute of Applied Anomalies (ZIAA) is an independent research institute and open archive, operated by Zazie Productions LLC. Organized into eight research divisions, the Institute develops experimental sound technology, perceptual interfaces and computational instruments, and publishes its work as a permanent, citable research archive.',
   // Expanded topical cluster for entity disambiguation and long-tail capture -
   // maps to knowsAbout / about / keywords across every schema.
   fields: [
@@ -100,7 +98,6 @@ export const ENTITY = {
     'https://github.com/zazieproductions/ZAZIE-INSTITUTE-OF-APPLIED-ANOMALIES'
   ],
   founders: ['Dr. V. Aris Thorne', 'Elena Mstislav', 'Dr. Tamsin Callow'],
-  foundingDateISO: '2021-01-15',
   address: {
     streetAddress: 'Research Division, Zazie Productions LLC',
     addressLocality: 'Mojave Basin',
@@ -116,7 +113,7 @@ export const ENTITY = {
 
 /**
  * Sister property - the commercial film-scoring portfolio operated by the
- * legal parent (Zazie Productions LLC) and founded by the same person as the
+ * legal parent (Zazie Productions LLC) and owned by the same person as the
  * Institute. Every contextual cross-property reference (homepage band, About
  * section, Founder fact sheet, footer line, division hubs, legal contact
  * blocks, llms.txt, README) derives from this constant so the URL and its

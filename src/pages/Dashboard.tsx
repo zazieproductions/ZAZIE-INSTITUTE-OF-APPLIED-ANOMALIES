@@ -77,7 +77,7 @@ export const Dashboard: React.FC = () => {
             </p>
 
             <p className="text-[11px] font-mono text-zinc-400">
-              Founded by{' '}
+              Directed by{' '}
               <Link to="/founder" className="text-[#dfb76c] hover:underline font-bold">{FOUNDER.name}</Link>
               {' '}· A research division of {ENTITY.legalParent}
             </p>
@@ -105,7 +105,7 @@ export const Dashboard: React.FC = () => {
             <div className="flex justify-center">
               <InstitutionalCrest size={72} variant="gold" />
             </div>
-            <div className="text-xs font-bold text-white tracking-wider">ZIAA · EST. 2021</div>
+            <div className="text-xs font-bold text-white tracking-wider">ZIAA · OPEN ARCHIVE</div>
             <p className="text-[11px] text-[#c5a059] italic">“{ENTITY.tagline}”</p>
             <p className="text-[10px] text-zinc-300 leading-normal border-t border-[#1b2636] pt-2">
               Documenting physical prototypes, custom audio software, speculative patent disclosures, and field
