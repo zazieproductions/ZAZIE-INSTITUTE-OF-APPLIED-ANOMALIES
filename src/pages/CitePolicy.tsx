@@ -116,7 +116,7 @@ export const CitePolicy: React.FC = () => {
           <code className="block font-mono text-xs text-zinc-200 leading-relaxed whitespace-pre-wrap">{CITATION.rootCitation}</code>
         </div>
         <p className="text-xs text-zinc-400 leading-relaxed">
-          The Institute was founded by <Link to="/founder" className="text-[#dfb76c] hover:underline">Zazie Kanwar-Torge</Link>,
+          The Institute is directed by <Link to="/founder" className="text-[#dfb76c] hover:underline">Zazie Kanwar-Torge</Link>,
           founder and owner of {CANONICAL.legalParent}, which holds all trademarks and copyrights in the archive - see the{' '}
           <Link to="/legal/trademarks" className="text-[#dfb76c] hover:underline">Trademarks &amp; IP Notice</Link>.
         </p>

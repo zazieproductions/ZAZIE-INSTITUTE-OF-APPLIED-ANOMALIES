@@ -38,7 +38,7 @@ const SEO: Record<LegalSectionKey, { title: string; description: string }> = {
   },
   trademarks: {
     title: 'Trademarks & IP Notice',
-    description: 'Trademark and copyright notice for the Zazie Institute of Applied Anomalies (ZIAA): all Institute names, marks and crests are trademarks of Zazie Productions LLC, founded by Zazie Kanwar-Torge. Full mark schedule.'
+    description: 'Trademark and copyright notice for the Zazie Institute of Applied Anomalies (ZIAA): all Institute names, marks and crests are trademarks of Zazie Productions LLC, owned by Zazie Kanwar-Torge. Full mark schedule.'
   }
 };
 
@@ -253,11 +253,11 @@ export const LegalDisclosuresPage: React.FC = () => {
                 The <strong>Zazie Institute of Applied Anomalies (ZIAA)</strong> is an independent experimental creative
                 research initiative and speculative engineering laboratory operated as an internal research and development
                 division of <strong>Zazie Productions LLC</strong>, a private commercial limited liability entity
-                founded and owned by <strong>Zazie Kanwar-Torge</strong> (<Link to="/founder" className="text-[#dfb76c] hover:underline">founder bio</Link>).
+                owned by <strong>Zazie Kanwar-Torge</strong> (<Link to="/founder" className="text-[#dfb76c] hover:underline">founder bio</Link>).
               </p>
               <p className="text-xs md:text-sm text-zinc-300 leading-relaxed">
-                ZIAA was established in 2021 to advance interdisciplinary investigations in modular audio systems,
-                computational creativity, physical computing, tactile perceptual interfaces, psychoacoustics, and speculative design.
+                ZIAA advances interdisciplinary investigations in modular audio systems, computational creativity,
+                physical computing, tactile perceptual interfaces, psychoacoustics, and speculative design.
                 All operations, publications, codebases, hardware prototypes, and physical workspaces are funded, owned,
                 and governed directly under the auspices of Zazie Productions LLC.
               </p>
@@ -570,7 +570,7 @@ export const LegalDisclosuresPage: React.FC = () => {
               <p className="text-xs md:text-sm text-zinc-300 leading-relaxed">
                 All original text, technical dossiers, design fiction narratives, heraldic crests, 3D models, user interface designs,
                 and custom DSP synthesis implementations are the proprietary intellectual property of <strong>Zazie Productions LLC</strong>
-                (founded and owned by <strong>Zazie Kanwar-Torge</strong>), all rights reserved under United States and international
+                (owned by <strong>Zazie Kanwar-Torge</strong>), all rights reserved under United States and international
                 copyright law. Copyright {TRADEMARK_NOTICE.copyright}
               </p>
               <p className="text-xs md:text-sm text-zinc-300 leading-relaxed">
@@ -769,7 +769,7 @@ export const LegalDisclosuresPage: React.FC = () => {
               <p className="text-xs md:text-sm text-zinc-300 leading-relaxed">
                 All trademarks, service marks, trade names, crests, logotypes and instrument titles associated with the{' '}
                 <strong>Zazie Institute of Applied Anomalies (ZIAA)</strong> are owned by{' '}
-                <strong>Zazie Productions LLC</strong>, a private company founded and owned by{' '}
+                <strong>Zazie Productions LLC</strong>, a private company owned by{' '}
                 <strong>Zazie Kanwar-Torge</strong> (<Link to="/founder" className="text-[#dfb76c] hover:underline">founder bio</Link>),
                 who is also the founder and director of the Institute. All archive text, technical dossiers, software,
                 recordings, 3D models and interface designs are copyright{' '}

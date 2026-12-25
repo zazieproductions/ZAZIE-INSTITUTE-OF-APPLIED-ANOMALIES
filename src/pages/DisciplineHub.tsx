@@ -29,7 +29,7 @@ const DISCIPLINE_META: Record<string, DisciplineMeta> = {
     name: 'Applied Anomalies',
     slug: 'applied-anomalies',
     longTitle: 'Applied Anomalies - Nonlinear Acoustics, Hysteresis & Perceptual Edge-Cases',
-    lede: 'Applied Anomalies is the founding division of ZIAA. It treats acoustic feedback, material hysteresis, room-mode anomalies and perceptual thresholds as design materials for instruments that sustain, remember and misbehave productively.',
+    lede: 'Applied Anomalies is a core division of ZIAA. It treats acoustic feedback, material hysteresis, room-mode anomalies and perceptual thresholds as design materials for instruments that sustain, remember and misbehave productively.',
     description: 'Applied Anomalies at ZIAA: nonlinear acoustic feedback, hysteresis-limited resonance and perceptual edge-case instruments. Prototypes, speculative patents and field notes from the anechoic chamber and spatial stage, 2021–2026.',
     editorial: [
       'Every enclosed space has a resonant fingerprint - standing frequencies set by dimensions, wall absorption and air temperature. Most audio engineering treats the moment those frequencies feed back as a failure to suppress. The Applied Anomalies studio inverts that premise: feedback is an instrument, hysteresis is a compositional parameter, and the room itself is a performer.',

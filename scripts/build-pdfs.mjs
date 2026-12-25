@@ -45,7 +45,7 @@ function genMonographPDF(m) {
   doc.font('Helvetica-Bold').fontSize(8).fillColor('#8c6d31')
     .text('ZAZIE INSTITUTE OF APPLIED ANOMALIES - ZIAA', { align: 'center' });
   doc.font('Helvetica').fontSize(7).fillColor('#666')
-    .text('Independent research institute and open research archive - Zazie Productions LLC · Founded by Zazie Kanwar-Torge', { align: 'center' });
+    .text('Independent research institute and open research archive - Zazie Productions LLC · Directed by Zazie Kanwar-Torge', { align: 'center' });
   doc.moveDown(0.5);
   doc.font('Helvetica').fontSize(6).fillColor('#999')
     .text(`${m.volume}  •  ISSN 2834-9180 (Online)  •  OPEN RESEARCH`, { align: 'center' });
@@ -100,7 +100,7 @@ function genMonographPDF(m) {
 
   // Footer - archival
   doc.font('Helvetica').fontSize(6).fillColor('#999')
-    .text(`Archival specimen - ZIAA Publications Division  •  ${canonicalUrl}  •  (c) 2021-2026 Zazie Productions LLC · Founded by Zazie Kanwar-Torge · All rights reserved  •  Cite as: ${m.author} et al., "${m.title}," ${m.volume}, ZIAA Press, ${m.date.slice(0,4)}.`, { align: 'center' });
+    .text(`Archival specimen - ZIAA Publications Division  •  ${canonicalUrl}  •  (c) 2021-2026 Zazie Productions LLC · Directed by Zazie Kanwar-Torge · All rights reserved  •  Cite as: ${m.author} et al., "${m.title}," ${m.volume}, ZIAA Press, ${m.date.slice(0,4)}.`, { align: 'center' });
 
   doc.end();
   return done.then(buf => {
@@ -128,7 +128,7 @@ function genPatentPDF(p) {
   const done = new Promise(res => doc.on('end', () => res(Buffer.concat(chunks))));
 
   doc.font('Helvetica-Bold').fontSize(7).fillColor('#8c6d31').text('ZAZIE INSTITUTE OF APPLIED ANOMALIES - SPECULATIVE PATENT DISCLOSURE', { align: 'center' });
-  doc.font('Helvetica').fontSize(6).fillColor('#666').text('Defensive publication - design-fiction hardware disclosure, not an issued patent  •  Zazie Productions LLC · Founded by Zazie Kanwar-Torge', { align: 'center' });
+  doc.font('Helvetica').fontSize(6).fillColor('#666').text('Defensive publication - design-fiction hardware disclosure, not an issued patent  •  Zazie Productions LLC · Directed by Zazie Kanwar-Torge', { align: 'center' });
   doc.moveDown(0.4);
   doc.strokeColor('#d4af37').lineWidth(0.5).moveTo(64, doc.y).lineTo(531, doc.y).stroke();
   doc.moveDown(1);

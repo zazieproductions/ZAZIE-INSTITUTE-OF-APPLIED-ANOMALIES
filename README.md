@@ -1,10 +1,10 @@
 # Zazie Institute of Applied Anomalies (ZIAA) - Research Archive
 
-**The Zazie Institute of Applied Anomalies (ZIAA)** is an independent research institute and open archive, founded in 2021 in the Mojave Basin, California, and operated by Zazie Productions LLC. Organized into eight research divisions, the Institute develops experimental sound technology, perceptual interfaces and computational instruments, and publishes its work as a permanent, citable record: 160 prototypes, 100 defensive patent disclosures, 330 research notes, 8 monographs, 16 field stations and a fellowship of 20 researchers.
+**The Zazie Institute of Applied Anomalies (ZIAA)** is an independent research institute and open archive, operated by Zazie Productions LLC. Organized into eight research divisions, the Institute develops experimental sound technology, perceptual interfaces and computational instruments, and publishes its work as a permanent, citable record: 160 prototypes, 100 defensive patent disclosures, 330 research notes, 8 monographs, 16 field stations and a fellowship of 20 researchers.
 
 Source for **https://zazieinstitute.org** - the public archive of the Zazie Institute of Applied Anomalies (ZIAA): prototypes, speculative patents, research notes, anomaly post‑mortems, fellows, field stations, monographs (ZIAA Transactions, ISSN 2834‑9180 online) and four interactive instruments (Acoustic Bench, SPECTRA//LAB, VOID//OCULUS, SYNTHESIS//SIGNAL).
 
-> **Founder.** ZIAA was founded by **[Zazie Kanwar-Torge](https://zazieinstitute.org/founder)**, founder and owner of Zazie Productions LLC and founder and director of the Institute.
+> **Founder.** ZIAA is directed by **[Zazie Kanwar-Torge](https://zazieinstitute.org/founder)**, founder and owner of Zazie Productions LLC and founder and director of the Institute.
 
 > **Other work.** Beyond the Institute, Zazie Productions LLC operates a commercial composition practice: [horror film scoring by Zazie Productions](https://horror.zazieproductions.com/) - original scores for psychological horror, folk horror and slow-burn thrillers, with selected cues, showreel and scoring commissions. Film-scoring inquiries are handled through that portfolio; research inquiries through the Institute.
 

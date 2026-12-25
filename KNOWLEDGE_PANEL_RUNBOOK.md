@@ -21,7 +21,7 @@ Everything verifiable by `npm run audit:geo` (group 7, knowledge-panel readiness
 
 | Signal | Where | Status |
 |---|---|---|
-| Entity home with full Organization JSON-LD | `/` (node `https://zazieinstitute.org/#organization`) | ✅ name, alternateName, url, square 512px logo ImageObject, slogan, email, PostalAddress, ContactPoint, foundingDate, foundingLocation, parentOrganization, founder (Person @id), knowsAbout, sameAs |
+| Entity home with full Organization JSON-LD | `/` (node `https://zazieinstitute.org/#organization`) | ✅ name, alternateName, url, square 512px logo ImageObject, slogan, email, PostalAddress, ContactPoint, parentOrganization, founder (Person @id), knowsAbout, sameAs |
 | WebSite node with SearchAction | `/` | ✅ |
 | Founder Person node, cross-referenced from every high-authority page | `/founder` + org `founder` | ✅ |
 | Consistent entity-type label ("independent research institute and open archive") | site copy, llms.txt, PDFs, README | ✅ (geo-check enforces echo + contamination scan) |
@@ -99,7 +99,7 @@ Still **do not create** a Wikidata item until independent third-party coverage
 exists (press, syllabi, podcasts, conference mentions). A deleted/vandalized
 item is worse than no item. When the notability bar is met, create the item
 with: instance of = research institute, official name, abbreviation, founder
-= Zazie Kanwar-Torge, inception 2021, headquarters location, official website,
+= Zazie Kanwar-Torge, headquarters location, official website,
 ISSN 2834-9180 (part of series), and add the Wikidata URI to `ENTITY.sameAs`
 + extend the geo-check allowlist.
 

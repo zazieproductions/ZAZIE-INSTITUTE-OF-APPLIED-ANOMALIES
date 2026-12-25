@@ -27,7 +27,7 @@ function crestSvg({ size = 512, withText = true, background = true, padding = 0 
   <circle cx="50" cy="50" r="44" fill="none" stroke="${GOLD}" stroke-width="0.8" opacity="0.8"/>
   <circle cx="50" cy="50" r="39" fill="none" stroke="${GOLD}" stroke-width="0.6" opacity="0.6"/>
   ${withText ? `<defs><path id="c" d="M 50,50 m -41.5,0 a 41.5,41.5 0 1,1 83,0 a 41.5,41.5 0 1,1 -83,0"/></defs>
-  <text fill="${GOLD}" font-size="3.8" letter-spacing="0.5" font-weight="600" opacity="0.85" font-family="STIX Two Text, Times New Roman, serif"><textPath href="#c" startOffset="50%" text-anchor="middle">ZAZIE INSTITUTE OF APPLIED ANOMALIES · EST 2021</textPath></text>` : ''}
+  <text fill="${GOLD}" font-size="3.8" letter-spacing="0.5" font-weight="600" opacity="0.85" font-family="STIX Two Text, Times New Roman, serif"><textPath href="#c" startOffset="50%" text-anchor="middle">ZAZIE INSTITUTE OF APPLIED ANOMALIES · ZIAA</textPath></text>` : ''}
   <path d="M 32 30 Q 50 27 68 30 V 54 Q 68 70 50 78 Q 32 70 32 54 Z" fill="#04070b" stroke="${GOLD}" stroke-width="1.4"/>
   <line x1="50" y1="30" x2="50" y2="78" stroke="${GOLD}" stroke-width="0.6" stroke-dasharray="1.5 1" opacity="0.7"/>
   <line x1="32" y1="50" x2="68" y2="50" stroke="${GOLD}" stroke-width="0.6" stroke-dasharray="1.5 1" opacity="0.7"/>
@@ -147,7 +147,7 @@ await og('og-default', { kicker: 'ZIAA · INDEPENDENT RESEARCH INSTITUTE &amp; O
 // Section-level OG cards consumed by src/seo/Seo.tsx (path-prefix mapping).
 // Keep subtitles count-free - section counts live in stats.json and drift.
 const sectionCards = [
-  ['og-about', { kicker: 'ZIAA · ENTITY PROFILE', title: ['Institute', 'Profile'], subtitle: 'Canonical profile · divisions · founding · status' }],
+  ['og-about', { kicker: 'ZIAA · ENTITY PROFILE', title: ['Institute', 'Profile'], subtitle: 'Canonical profile · divisions · leadership · status' }],
   ['og-founder', { kicker: 'ZIAA · FOUNDER &amp; DIRECTOR', title: ['Zazie', 'Kanwar-Torge'], subtitle: 'Founder, Zazie Productions LLC · Founder &amp; Director, ZIAA' }],
   ['og-prototypes', { kicker: 'ZIAA · ARCHIVE', title: ['Prototypes', 'Archive'], subtitle: 'Experimental instruments · bench to field deployment' }],
   ['og-patents', { kicker: 'ZIAA · DEFENSIVE PUBLICATION', title: ['Speculative', 'Patent Dossiers'], subtitle: 'Defensive disclosures · claims · prior-art critique' }],

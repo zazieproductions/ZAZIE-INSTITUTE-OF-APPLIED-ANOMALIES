@@ -7,7 +7,7 @@ import { PageHeader } from '../components/PageHeader';
 import { DISCIPLINE_SLUGS } from '../seo/site';
 
 const DISCIPLINE_INDEX_META: Record<string, { summary: string; countLabel: string }> = {
-  'applied-anomalies': { summary: 'Nonlinear feedback, hysteresis and perceptual anomalies as instruments.', countLabel: 'Founding Division' },
+  'applied-anomalies': { summary: 'Nonlinear feedback, hysteresis and perceptual anomalies as instruments.', countLabel: 'Core Division' },
   'experimental-audio-systems': { summary: 'Custom synthesis hardware and spatial diffusion systems.', countLabel: 'Hard Systems' },
   'computational-creativity': { summary: 'Autonomous agents and neural latent composition.', countLabel: 'Generative Agents' },
   'speculative-engineering': { summary: 'Design-fiction hardware kept open via defensive publication.', countLabel: 'Counterfactuals' },

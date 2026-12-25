@@ -17,15 +17,15 @@ const CRUMBS = [
 const FAQ = [
   {
     q: 'Who is Zazie Kanwar-Torge?',
-    a: 'Zazie Kanwar-Torge is the founder and owner of Zazie Productions LLC and the founder and director of the Zazie Institute of Applied Anomalies (ZIAA), the independent research institute and open archive the company operates from the Mojave Basin, California.'
+    a: 'Zazie Kanwar-Torge is the founder and owner of Zazie Productions LLC and the founder and director of the Zazie Institute of Applied Anomalies (ZIAA), the independent research institute and open archive operated by the company.'
   },
   {
-    q: 'Who founded the Zazie Institute of Applied Anomalies?',
-    a: 'The Zazie Institute of Applied Anomalies (ZIAA) was founded by Zazie Kanwar-Torge in 2021 in the Mojave Basin, California, and has been operated since as the research division of Zazie Productions LLC.'
+    q: 'Who directs the Zazie Institute of Applied Anomalies?',
+    a: 'Zazie Kanwar-Torge is the Institute’s founder and director. ZIAA is operated as the research division of Zazie Productions LLC.'
   },
   {
     q: 'Who owns Zazie Productions LLC?',
-    a: 'Zazie Productions LLC is a private company founded and owned by Zazie Kanwar-Torge. The company funds, owns and governs all Institute operations, publications, prototypes and workspaces.'
+    a: 'Zazie Productions LLC is a private company owned by Zazie Kanwar-Torge. The company funds, owns and governs all Institute operations, publications, prototypes and workspaces.'
   },
   {
     q: 'Who holds the trademarks and copyrights in ZIAA materials?',
@@ -97,16 +97,15 @@ export const Founder: React.FC = () => (
       <div className="lg:col-span-2 bg-[#05080f] border border-[#213045] rounded-xl p-6 space-y-4 text-sm text-zinc-300 leading-relaxed">
         <h2 id="mandate" className="text-lg font-bold text-white">Leadership &amp; mandate</h2>
         <p>
-          <strong className="text-zinc-100">Zazie Kanwar-Torge</strong> founded the {ENTITY.name} ({ENTITY.abbreviation}) in{' '}
-          {ENTITY.founded} in the Mojave Basin, California, as the research division of{' '}
-          <strong className="text-zinc-100">{ENTITY.legalParent}</strong>. As founder and director, {FOUNDER.name} sets
-          the Institute&apos;s research program across its eight divisions - applied anomalies, experimental audio
-          systems, computational creativity, speculative engineering, perceptual interfaces, generative software,
-          signal archaeology and acoustic architecture - and directs the {archiveStats.operationalYears} research cycle
-          documented in this archive.
+          <strong className="text-zinc-100">Zazie Kanwar-Torge</strong> directs the {ENTITY.name} ({ENTITY.abbreviation})
+          as the research division of <strong className="text-zinc-100">{ENTITY.legalParent}</strong>. As founder and
+          director, {FOUNDER.name} sets the Institute&apos;s research program across its eight divisions - applied
+          anomalies, experimental audio systems, computational creativity, speculative engineering, perceptual
+          interfaces, generative software, signal archaeology and acoustic architecture - and directs the{' '}
+          {archiveStats.operationalYears} research cycle documented in this archive.
         </p>
         <p>
-          The archive {FOUNDER.name} established now holds {archiveStats.totalPrototypes} prototypes,{' '}
+          The archive now holds {archiveStats.totalPrototypes} prototypes,{' '}
           {archiveStats.totalPatents} defensive patent disclosures, {archiveStats.totalLogs} research notes,{' '}
           {archiveStats.totalMonographs} monographs, {archiveStats.totalFieldSites} field stations and a fellowship of{' '}
           {archiveStats.totalPersonnel} researchers - published as a permanent, citable record under the Institute&apos;s{' '}
@@ -114,7 +113,7 @@ export const Founder: React.FC = () => (
         </p>
         <h2 className="text-lg font-bold text-white pt-2">Ownership &amp; intellectual property</h2>
         <p>
-          {ENTITY.legalParent}, founded and owned by {FOUNDER.name}, holds all rights in the Institute&apos;s names,
+          {ENTITY.legalParent}, owned by {FOUNDER.name}, holds all rights in the Institute&apos;s names,
           marks, archive and instruments. Institute designations such as {TRADEMARK_NOTICE.marks.slice(0, 6).join('™, ')}™
           are trademarks of {ENTITY.legalParent}, and all archive materials are copyright {TRADEMARK_NOTICE.copyright} The
           complete mark schedule and usage terms are published in the{' '}
@@ -131,7 +130,6 @@ export const Founder: React.FC = () => (
           <div><dt className="text-zinc-400">Role</dt><dd className="text-zinc-100">{FOUNDER.shortRole}</dd></div>
           <div><dt className="text-zinc-400">Company</dt><dd className="text-zinc-100">{ENTITY.legalParent} (founder &amp; owner)</dd></div>
           <div><dt className="text-zinc-400">Institute</dt><dd className="text-zinc-100">{ENTITY.name} ({ENTITY.abbreviation})</dd></div>
-          <div><dt className="text-zinc-400">Founded</dt><dd className="text-zinc-100">{ENTITY.founded} - Mojave Basin, California</dd></div>
           <div><dt className="text-zinc-400">Research cycle</dt><dd className="text-zinc-100">{archiveStats.operationalYears}</dd></div>
           <div>
             <dt className="text-zinc-400">Film scoring practice</dt>
@@ -156,8 +154,8 @@ export const Founder: React.FC = () => (
       </aside>
     </section>
 
-    <section aria-labelledby="founded-operates" className="bg-[#05080f] border border-[#213045] rounded-xl p-6 space-y-4">
-      <h2 id="founded-operates" className="text-lg font-bold text-white">What {FOUNDER.name} founded and operates</h2>
+    <section aria-labelledby="directs-operates" className="bg-[#05080f] border border-[#213045] rounded-xl p-6 space-y-4">
+      <h2 id="directs-operates" className="text-lg font-bold text-white">What {FOUNDER.name} directs and operates</h2>
       <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
         <li>
           <Link to="/" className="block h-full p-3.5 bg-[#03060a] border border-[#1b2738] hover:border-[#dfb76c]/70 rounded-lg group">

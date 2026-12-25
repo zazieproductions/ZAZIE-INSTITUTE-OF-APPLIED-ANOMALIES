@@ -21,7 +21,7 @@
  *     canonical vocabulary in llms.txt (single source of truth).
  *  7. Knowledge-panel readiness - the Organization node on / carries every
  *     field Google's entity systems consume (name, alternateName, url, square
- *     logo, sameAs, foundingDate, address, contactPoint, founder, parent),
+ *     logo, sameAs, address, contactPoint, founder, parent),
  *     the WebSite node carries a SearchAction, SERP favicon assets exist, and
  *     site-verification metas are reported (warn only - operator token).
  *
@@ -216,7 +216,7 @@ if (vocabDefs.filter(d => d.length >= 40).length > 0) ok(`${parity}/${vocabDefs.
 console.log('[geo] 7/7 knowledge-panel readiness (Organization entity node)');
 // Google assembles Organization knowledge panels from the entity home's
 // structured data. Verify every field Google's docs name as consumed:
-// name, alternateName, url, logo (square >= 112px), sameAs, foundingDate,
+// name, alternateName, url, logo (square >= 112px), sameAs,
 // address, contactPoint, founder, parentOrganization.
 {
   const blocks = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => {
@@ -228,7 +228,7 @@ console.log('[geo] 7/7 knowledge-panel readiness (Organization entity node)');
 
   if (!org) fail('homepage JSON-LD carries no Organization node at the canonical @id');
   else {
-    for (const field of ['name', 'alternateName', 'url', 'logo', 'sameAs', 'foundingDate', 'address', 'contactPoint', 'founder', 'parentOrganization', 'email']) {
+    for (const field of ['name', 'alternateName', 'url', 'logo', 'sameAs', 'address', 'contactPoint', 'founder', 'parentOrganization', 'email']) {
       const v = org[field];
       const present = Array.isArray(v) ? v.length > 0 : v != null && v !== '';
       if (!present) fail(`Organization node missing ${field} (knowledge-panel input)`);

@@ -45,7 +45,7 @@ export const InstitutionalCrest: React.FC<CrestProps> = ({
       />
       <text fill={strokeColor} fontSize="3.8" letterSpacing="0.14em" fontWeight="600" opacity="0.85">
         <textPath href="#crestCircle" startOffset="50%" textAnchor="middle">
-          ZAZIE INSTITUTE OF APPLIED ANOMALIES · EST 2021
+          ZAZIE INSTITUTE OF APPLIED ANOMALIES · ZIAA
         </textPath>
       </text>
 

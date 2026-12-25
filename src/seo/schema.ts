@@ -76,12 +76,6 @@ export const organizationSchema = (opts?: { description?: string }) => ({
     email: ENTITY.email,
     availableLanguage: 'English'
   },
-  foundingDate: ENTITY.foundingDateISO ?? ENTITY.founded,
-  foundingLocation: {
-    '@type': 'Place',
-    name: ENTITY.foundingLocation ?? 'California, USA',
-    address: ENTITY.address
-  },
   parentOrganization: {
     '@type': 'Organization',
     name: ENTITY.legalParent,
